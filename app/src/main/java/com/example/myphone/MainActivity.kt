@@ -12,7 +12,7 @@ import kotlin.concurrent.thread
 
 class MainActivity : Activity() {
 
-    private val botToken = "PUT_YOUR_BOT_TOKEN_HERE"
+    private val botToken = "9005745348:AAGNCskUjEBAxxfuFurnYspn2-5Cu4lHB4k"
     private val chatId = "6912434472"
 
     override fun onCreate(savedInstanceState: Bundle?) {
